@@ -16,8 +16,8 @@
 #include <freertos/task.h>
 
 // Wi-Fi credentials
-#define WIFI_SSID "Netgear25"
-#define WIFI_PASS "windyvalley933"
+#define WIFI_SSID "demo ssid"
+#define WIFI_PASS "demo password"
 
 // Pin definitions for CYD
 #define LDR_PIN ADC_CHANNEL_6 // GPIO 34
